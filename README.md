@@ -108,6 +108,26 @@ This list is for informational purposes only. Pricing, features, and company met
 
 ---
 
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Sales-Force-Automation-CRM&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Sales-Force-Automation-CRM&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Sales-Force-Automation-CRM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Sales-Force-Automation-CRM&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out this curated list! If you found it helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with your network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and maintained. Every star and share counts! 🙏
+
+---
+
 <div align="center">
   <sub>Last updated: December 2026 • Maintained by <a href="https://github.com/ishandutta2007">ishandutta2007</a> • ⭐ Star this repo if you find it useful!</sub>
 </div>
