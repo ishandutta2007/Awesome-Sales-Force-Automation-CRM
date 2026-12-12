@@ -33,16 +33,16 @@
 
 | Platform | Starting Price (per user/mo) | Free Tier / Trial Details | Company Revenue / Valuation |
 |----------|------------------------------|---------------------------|----------------------------|
-| **Microsoft Dynamics 365 Sales** 🏢 | $65 (Professional), $95 (Enterprise) | 30-day free trial; no permanent free tier | **$245B revenue** (Microsoft FY2024), **$3.1T market cap** |
-| **Salesforce Sales Cloud** ☁️ | $25 (Starter), $80 (Professional) | 30-day free trial; no permanent free tier | **$34.9B revenue** (FY2024) |
-| **SAP Sales Cloud** 🇩🇪 | $150/user/month | 30-day free trial; no permanent free tier | **€30.9B revenue** (SAP FY2023) |
-| **monday sales CRM** 📋 | $12 (Basic), $17 (Standard) | **Free forever**: up to 2 seats, 1,000 items, basic CRM | **$724M revenue** (FY2024), **$12B market cap** |
-| **HubSpot Sales Hub** 🟠 | $20 (Starter), $100 (Professional) | **Free forever**: up to 1M contacts, 5 users, basic CRM features | **$2.6B revenue** (FY2024), **$32B market cap** |
-| **Freshsales (Freshworks)** 🍊 | $9 (Growth), $39 (Pro) | **Free forever**: up to 3 users, 1,000 contacts, basic CRM | **$713M revenue** (Freshworks FY2024), **$5.5B market cap** |
-| **Zoho CRM** 🐘 | $14 (Standard), $23 (Professional) | **Free forever**: up to 3 users, 1,000 leads, basic features | **$1.2B+ revenue** (Zoho Corp 2023), private |
-| **Pipedrive** 🔄 | $14 (Essential), $34 (Advanced) | 14-day free trial; no permanent free tier | **€115M revenue** (2023), **$1.5B valuation** (2022) |
-| **Close** 📞 | $29 (Startup), $69 (Professional) | 14-day free trial; no permanent free tier | **~$50M ARR** (2023), **$600M valuation** (2021) |
-| **Copper** 🔗 | $29 (Basic), $69 (Professional) | 14-day free trial; no permanent free tier | **~$50M ARR** (2023), **$1.3B valuation** (2021) |
+| **Microsoft Dynamics 365 Sales** 🏢 | $65 (Professional), $95 (Enterprise), $135 (Premium) | 30-day free trial; no permanent free tier | **$245B revenue** (Microsoft FY2024), **$3.1T market cap** |
+| **Salesforce Sales Cloud** ☁️ | $25 (Starter), $100 (Pro), $195 (Core), $395 (Advanced), $550 (Max) | 30-day free trial; Free Suite: $0 for up to 10 users (limited features) | **$34.9B revenue** (FY2024), **~$250B market cap** |
+| **SAP Sales Cloud** 🇩🇪 | $136/user/month (blocks of 1, 3-36 month contract) | 30-day free trial; no permanent free tier | **€34.5B revenue** (SAP FY2023), **~€180B market cap** |
+| **monday sales CRM** 📋 | $9 (Basic), $12 (Standard), $19 (Pro) | **Free forever**: up to 2 seats, 3 boards, 200+ templates | **$724M revenue** (FY2023), **~$12B market cap** (NASDAQ: MNDY) |
+| **HubSpot Sales Hub** 🟠 | $7/seat/mo (Starter, annual), $90/seat/mo (Pro, annual), $150/seat/mo (Enterprise, annual) | **Free forever**: up to 2 users, full CRM + Marketing/Sales/Service tools | **$2.17B revenue** (FY2023), **~$30B market cap** |
+| **Freshsales (Freshworks)** 🍊 | $9 (Growth), $39 (Pro), $59 (Enterprise) | **Free forever**: up to 2 users, contact management, deals, email, phone, chat | **$596M revenue** (Freshworks FY2023), **~$4.5B market cap** (NASDAQ: FRSH) |
+| **Zoho CRM** 🐘 | $14 (Standard), $23 (Professional), $40 (Enterprise) | **Free forever**: up to 3 users, contact mgmt, workflows, 10 email templates, APIs | **~$1B+ revenue** (Zoho Corp 2023), private |
+| **Pipedrive** 🔄 | $14 (Lite), $39 (Growth), $59 (Premium), $79 (Ultimate) | 14-day free trial; no permanent free tier | **~$100M+ ARR** (2023), **$1.5B valuation** (2022 Series D) |
+| **Close** 📞 | $9 (Solo, 1 user), $35 (Essentials), $99 (Growth), $139 (Scale) | 14-day free trial + 30-day money-back; no permanent free tier | **~$30-50M ARR** (2023), private |
+| **Copper** 🔗 | $23 (Basic), $59 (Professional), $99 (Business) | 14-day free trial; no permanent free tier | **~$50-80M ARR** (2023), **~$600M+ valuation** (2021 Series C, private) |
 
 ---
 
