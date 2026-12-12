@@ -1,243 +1,113 @@
 # Awesome-Sales-Force-Automation-CRM
 
-## Top Sales Force Automation & CRM Ecosystem
+<div align="center">
+  <img src="assets/banner.svg" alt="Awesome Sales Force Automation & CRM" width="100%">
+</div>
 
+<div align="center">
+  <!-- Left side badges -->
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Sales-Force-Automation-CRM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Sales-Force-Automation-CRM?style=flat-square&logo=github&color=gold" alt="Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Sales-Force-Automation-CRM/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Sales-Force-Automation-CRM?style=flat-square&logo=github&color=blue" alt="Forks" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Sales-Force-Automation-CRM/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Sales-Force-Automation-CRM?style=flat-square&color=green" alt="License" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Sales-Force-Automation-CRM/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Sales-Force-Automation-CRM?style=flat-square&color=red" alt="Issues" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Sales-Force-Automation-CRM/pulls"><img src="https://img.shields.io/github/issues-pr/ishandutta2007/Awesome-Sales-Force-Automation-CRM?style=flat-square&color=brightgreen" alt="Pull Requests" /></a>
+  <!-- Right side badge -->
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&logo=github" /></a>
+</div>
 
+---
 
-**Curated List of SaaS/Enterprise Platforms & Open-Source GitHub Projects**  
+## 📊 Sector Overview & Market Dynamics
 
-*Focused on Sales Force Automation (SFA), Lead & Pipeline Management, Account & Contact Tracking, Email Sequences, Sales Forecasting & Revenue Operations*  
+> **Market Size**: The global Sales Force Automation (SFA) & CRM market was valued at **~$65B in 2023** and is projected to reach **~$145B by 2030** (CAGR ~12%). The broader CRM market including marketing/service clouds exceeds **$100B+ annually**.
+>
+> **Market Structure**: **Moderately concentrated** — Top 5 vendors (Salesforce, SAP, Microsoft, Oracle, HubSpot) control ~50% of enterprise revenue, but a long tail of 200+ SMB-focused and vertical-specific players creates healthy fragmentation. No single "winner-take-all" dynamic; buyer preferences split by company size, industry, and ecosystem lock-in.
 
-**Last updated: December 2026**
+---
 
+## 🏢 SaaS/Hosted Platforms
 
+*Sorted by company revenue/valuation (descending)*
 
-This repository tracks notable **SaaS/enterprise platforms** and **open-source projects** for **Sales Force Automation (SFA) & CRM**. These platforms empower sales teams and revenue operations leaders to capture and score leads, manage visual deal pipelines, automate multi-step email and call outreach, forecast quota attainment, and unify customer relationship data.
+| Platform | Starting Price (per user/mo) | Free Tier / Trial Details | Company Revenue / Valuation |
+|----------|------------------------------|---------------------------|----------------------------|
+| **Microsoft Dynamics 365 Sales** 🏢 | $65 (Professional), $95 (Enterprise) | 30-day free trial; no permanent free tier | **$245B revenue** (Microsoft FY2024), **$3.1T market cap** |
+| **Salesforce Sales Cloud** ☁️ | $25 (Starter), $80 (Professional) | 30-day free trial; no permanent free tier | **$34.9B revenue** (FY2024) |
+| **SAP Sales Cloud** 🇩🇪 | $150/user/month | 30-day free trial; no permanent free tier | **€30.9B revenue** (SAP FY2023) |
+| **monday sales CRM** 📋 | $12 (Basic), $17 (Standard) | **Free forever**: up to 2 seats, 1,000 items, basic CRM | **$724M revenue** (FY2024), **$12B market cap** |
+| **HubSpot Sales Hub** 🟠 | $20 (Starter), $100 (Professional) | **Free forever**: up to 1M contacts, 5 users, basic CRM features | **$2.6B revenue** (FY2024), **$32B market cap** |
+| **Freshsales (Freshworks)** 🍊 | $9 (Growth), $39 (Pro) | **Free forever**: up to 3 users, 1,000 contacts, basic CRM | **$713M revenue** (Freshworks FY2024), **$5.5B market cap** |
+| **Zoho CRM** 🐘 | $14 (Standard), $23 (Professional) | **Free forever**: up to 3 users, 1,000 leads, basic features | **$1.2B+ revenue** (Zoho Corp 2023), private |
+| **Pipedrive** 🔄 | $14 (Essential), $34 (Advanced) | 14-day free trial; no permanent free tier | **€115M revenue** (2023), **$1.5B valuation** (2022) |
+| **Close** 📞 | $29 (Startup), $69 (Professional) | 14-day free trial; no permanent free tier | **~$50M ARR** (2023), **$600M valuation** (2021) |
+| **Copper** 🔗 | $29 (Basic), $69 (Professional) | 14-day free trial; no permanent free tier | **~$50M ARR** (2023), **$1.3B valuation** (2021) |
 
+---
 
+## 💻 Open-Source GitHub Projects
 
-**Examples** include SAP Sales Cloud, Salesforce Sales Cloud, HubSpot Sales Hub, Pipedrive, Zoho CRM, Microsoft Dynamics 365 Sales, Close, Freshsales, Copper, and monday sales CRM (the category leaders).
+*Sorted by GitHub stars (descending) — badges link to stargazers page*
 
+| Project | ⭐ Stars | Description |
+|---------|---------|-------------|
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="Stars"/></a> | Fair-code workflow automation (400+ integrations) for lead enrichment, deal alerts, CRM sync |
+| [apache/superset](https://github.com/apache/superset) | <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="Stars"/></a> | Open-source BI platform for sales velocity, win-rate, quota attainment dashboards |
+| [nocodb/nocodb](https://github.com/nocodb/nocodb) | <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="Stars"/></a> | Airtable-style no-code database for custom CRM pipelines, Kanban boards, lead enrichment |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | <a href="https://github.com/twentyhq/twenty/stargazers"><img src="https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white" alt="Stars"/></a> | Modern open-source CRM (Salesforce/Pipedrive alternative) with TypeScript/React, Kanban, email sync |
+| [odoo/odoo](https://github.com/odoo/odoo) | <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Stars"/></a> | Modular business suite with Kanban CRM, lead scoring, VoIP/email, quote-to-order |
+| [calcom/cal.diy](https://github.com/calcom/cal.diy) | <a href="https://github.com/calcom/cal.diy/stargazers"><img src="https://img.shields.io/github/stars/calcom/cal.diy?style=social&color=white" alt="Stars"/></a> | Open-source scheduling infrastructure (Calendly alt) with round-robin routing, CRM sync |
+| [metabase/metabase](https://github.com/metabase/metabase) | <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="Stars"/></a> | Self-hosted BI for CRM SQL databases — sales forecasts, pipeline dashboards |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="Stars"/></a> | Modern CRM on Frappe Framework with deal pipelines, call logs, WhatsApp/email, SLA tracking |
+| [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="Stars"/></a> | Omnichannel engagement platform capturing website chat, WhatsApp, social leads into pipelines |
+| [monicahq/monica](https://github.com/monicahq/monica) | <a href="https://github.com/monicahq/monica/stargazers"><img src="https://img.shields.io/github/stars/monicahq/monica?style=social&color=white" alt="Stars"/></a> | Personal relationship management for founders/consultants — interactions, reminders, notes |
+| [knadh/listmonk](https://github.com/knadh/listmonk) | <a href="https://github.com/knadh/listmonk/stargazers"><img src="https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white" alt="Stars"/></a> | High-performance self-hosted newsletter/email campaign manager for outbound nurture |
+| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | <a href="https://github.com/krayin/laravel-crm/stargazers"><img src="https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white" alt="Stars"/></a> | Laravel CRM with Kanban lead pipelines, activity tracking, email integration, product catalogs |
+| [mautic/mautic](https://github.com/mautic/mautic) | <a href="https://github.com/mautic/mautic/stargazers"><img src="https://img.shields.io/github/stars/mautic/mautic?style=social&color=white" alt="Stars"/></a> | Marketing & sales engagement automation — lead scoring, drip campaigns, landing pages, CRM sync |
+| [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) | <a href="https://github.com/invoiceninja/invoiceninja/stargazers"><img src="https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white" alt="Stars"/></a> | Quoting, proposals, client portal — branded quotes, e-signatures, payments |
+| [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | <a href="https://github.com/SuiteCRM/SuiteCRM/stargazers"><img src="https://img.shields.io/github/stars/SuiteCRM/SuiteCRM?style=social&color=white" alt="Stars"/></a> | Enterprise-grade SFA/CRM — lead-to-cash, territory security, quotes, campaigns, reporting |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | <a href="https://github.com/Dolibarr/dolibarr/stargazers"><img src="https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white" alt="Stars"/></a> | All-in-one ERP/CRM for SMBs — prospects, proposals, orders, invoicing, emailings |
+| [baserow/baserow](https://github.com/baserow/baserow) | <a href="https://github.com/baserow/baserow/stargazers"><img src="https://img.shields.io/github/stars/baserow/baserow?style=social&color=white" alt="Stars"/></a> | No-code database for custom Attio/Airtable-style CRM pipelines and lead tables |
+| [espocrm/espocrm](https://github.com/espocrm/espocrm) | <a href="https://github.com/espocrm/espocrm/stargazers"><img src="https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white" alt="Stars"/></a> | Lightweight extensible CRM — leads, opportunities, accounts, calendar/email sync, BPM, REST API |
+| [cortezaproject/corteza](https://github.com/cortezaproject/corteza) | <a href="https://github.com/cortezaproject/corteza/stargazers"><img src="https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white" alt="Stars"/></a> | Low-code platform & Salesforce alt — full CRM app, visual workflows, federated data |
+| [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm) | <a href="https://github.com/marmelab/atomic-crm/stargazers"><img src="https://img.shields.io/github/stars/marmelab/atomic-crm?style=social&color=white" alt="Stars"/></a> | Lightweight dev-friendly CRM (React Admin + Supabase) — contacts, deal boards, tasks |
+| [oroinc/crm](https://github.com/oroinc/crm) | <a href="https://github.com/oroinc/crm/stargazers"><img src="https://img.shields.io/github/stars/oroinc/crm?style=social&color=white" alt="Stars"/></a> | B2B/e-commerce CRM — 360° customer views, pipelines, segmentation, marketing automation |
+| [vtiger-crm/vtigercrm](https://github.com/vtiger-crm/vtigercrm) | <a href="https://github.com/vtiger-crm/vtigercrm/stargazers"><img src="https://img.shields.io/github/stars/vtiger-crm/vtigercrm?style=social&color=white" alt="Stars"/></a> | Established CRM — sales automation, lead routing, forecasting, inventory/quotes, support |
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for modern open-source CRMs (Salesforce/Pipedrive alternatives), enterprise SFA suites, modular ERP CRM apps, sales outreach & cold-email automation engines, and scheduling/quoting tools — ideal for sales leaders, RevOps engineers, startup founders, and full-stack developers.
+### 🌟 Additional Strong Open-Source Options
 
+| Project | ⭐ Stars | Description |
+|---------|---------|-------------|
+| [axelor/axelor-open-suite](https://github.com/axelor/axelor-open-suite) | <a href="https://github.com/axelor/axelor-open-suite/stargazers"><img src="https://img.shields.io/github/stars/axelor/axelor-open-suite?style=social&color=white" alt="Stars"/></a> | Modular ERP/CRM with BPMN workflow-driven sales pipelines, territories, mobile apps |
+| [YetiForceCompany/YetiForceCRM](https://github.com/YetiForceCompany/YetiForceCRM) | <a href="https://github.com/YetiForceCompany/YetiForceCRM/stargazers"><img src="https://img.shields.io/github/stars/YetiForceCompany/YetiForceCRM?style=social&color=white" alt="Stars"/></a> | Feature-rich B2B CRM — advanced permissions, time tracking, quote modules |
+| [formbricks/formbricks](https://github.com/formbricks/formbricks) | <a href="https://github.com/formbricks/formbricks/stargazers"><img src="https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white" alt="Stars"/></a> | Lead capture surveys, micro-polls, customer discovery forms feeding CRM workflows |
+| [docusealco/docuseal](https://github.com/docusealco/docuseal) | <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="Stars"/></a> | Self-hosted e-signatures & fillable PDF contracts for deal closing, MSA/SOW sign-offs |
+| [crawl4ai/crawl4ai](https://github.com/crawl4ai/crawl4ai) + [n8n-io/n8n](https://github.com/n8n-io/n8n) | <a href="https://github.com/crawl4ai/crawl4ai/stargazers"><img src="https://img.shields.io/github/stars/crawl4ai/crawl4ai?style=social&color=white" alt="Stars"/></a> + <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="Stars"/></a> | Open-source web data extraction + workflow automation to enrich prospect firmographics |
 
+---
+
+## 🤝 How to Contribute
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+1. Fork the repo
+2. Add your entry in the appropriate section (SaaS or Open-Source)
+3. Ensure pricing, free tier, and company data are accurate and sourced
+4. For open-source: include star badge linking to stargazers page
+5. Sort tables as specified (SaaS by company size desc, OSS by stars desc)
+6. Submit PR 🚀
 
+---
 
-## Table of Contents
+## ⚖️ Disclaimer
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+This list is for informational purposes only. Pricing, features, and company metrics change frequently. Always verify with official sources before making purchasing decisions. Inclusion does not imply endorsement.
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+---
 
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[SAP Sales Cloud (SAP CX)](https://sap.com)**  
-
-  Enterprise Sales Force Automation platform delivering AI-guided selling, territory and quota management, intelligent forecasting, and deep S/4HANA ERP integration.
-
-
-
-- **[Salesforce Sales Cloud](https://salesforce.com)**  
-
-  Industry-standard enterprise CRM and SFA platform offering customizable opportunity pipelines, Einstein AI forecasting, CPQ, workflow automation, and AppExchange extensibility.
-
-
-
-- **[HubSpot Sales Hub](https://hubspot.com)**  
-
-  All-in-one sales CRM platform uniting deal pipelines, email sequences, meeting scheduling, call tracking, sales playbooks, and revenue analytics.
-
-
-
-- **[Pipedrive](https://pipedrive.com)**  
-
-  Activity-based visual sales CRM designed for high-velocity sales teams with drag-and-drop Kanban pipelines, AI sales assistants, email sync, and workflow automation.
-
-
-
-- **[Zoho CRM](https://zoho.com)**  
-
-  Customizable omnichannel CRM and SFA suite featuring Zia AI predictions, Canvas visual UI builder, territory management, cadence automation, and Zoho ecosystem sync.
-
-
-
-- **[Microsoft Dynamics 365 Sales](https://microsoft.com)**  
-
-  Enterprise CRM integrated natively with Microsoft 365, Teams, LinkedIn Sales Navigator, and Copilot AI for relationship intelligence and pipeline forecasting.
-
-
-
-- **[Close](https://close.com)**  
-
-  Inside-sales CRM engineered for SMBs and startups with built-in power/predictive dialers, two-way email sync, SMS outreach, and automated sales workflows.
-
-
-
-- **[Freshsales (Freshworks)](https://freshworks.com)**  
-
-  AI-powered sales CRM featuring Freddy AI contact scoring, built-in cloud telephony, visual deal pipelines, and automated multi-channel sales sequences.
-
-
-
-- **[Copper](https://copper.com)**  
-
-  CRM built specifically for Google Workspace users, automatically capturing contacts, emails, and calendar events directly from Gmail and Google Calendar.
-
-
-
-- **[monday sales CRM](https://monday.com)**  
-
-  Flexible, visual CRM built on the monday.com Work OS enabling sales teams to customize deal boards, automate follow-ups, and track post-sales onboarding.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Twenty CRM (`twentyhq/twenty`)](https://github.com)**  
-
-  Modern, fast-growing open-source CRM (Salesforce/Pipedrive alternative) built with TypeScript/React featuring customizable data models, Kanban pipelines, email sync, and workflows.
-
-
-
-- **[EspoCRM (`espocrm/espocrm`)](https://github.com)**  
-
-  Fast, lightweight, and highly extensible open-source CRM platform offering leads, opportunities, accounts, calendar/email sync, BPM workflows, and REST APIs.
-
-
-
-- **[SuiteCRM (`salesagility/SuiteCRM`)](https://github.com)**  
-
-  Enterprise-grade open-source Sales Force Automation and CRM suite providing full lead-to-cash pipelines, territory/role security, quotes, marketing campaigns, and reporting.
-
-
-
-- **[Odoo (CRM & Sales Suite)](https://github.com)**  
-
-  Modular open-source business suite featuring an intuitive Kanban CRM pipeline, automated lead scoring, VoIP/email integration, meeting scheduling, and quote-to-order conversion.
-
-
-
-- **[ERPNext (Frappe CRM & Selling)](https://github.com)**  
-
-  Dedicated, modern open-source CRM built on the Frappe Framework (alongside ERPNext) offering customizable deal pipelines, call logs, email/WhatsApp integration, and SLA tracking.
-
-
-
-- **[Krayin CRM (`krayin/laravel-crm`)](https://github.com)**  
-
-  Sleek open-source CRM built on Laravel offering visual Kanban lead pipelines, activity tracking, email integration, product catalogs, and custom attributes.
-
-
-
-- **[Monica (`monicahq/monica`)](https://github.com)**  
-
-  Open-source personal and relationship management system ideal for founders, consultants, and relationship-driven professionals tracking interactions, reminders, and notes.
-
-
-
-- **[Dolibarr ERP & CRM](https://github.com)**  
-
-  All-in-one open-source ERP and CRM for SMBs uniting prospect/customer management, commercial proposals, sales orders, invoicing, and emailings.
-
-
-
-- **[OroCRM (`oroinc/crm`)](https://github.com)**  
-
-  Flexible open-source B2B and multichannel e-commerce CRM featuring 360-degree customer views, sales pipelines, segmentation, and automated marketing/sales workflows.
-
-
-
-- **[Corteza (`cortezaproject/corteza`)](https://github.com)**  
-
-  Enterprise-grade open-source low-code platform and Salesforce alternative featuring a full CRM application, customizable records, visual workflow automation, and federated data.
-
-
-
-- **[Vtiger CRM Open Source (`vtiger/vtigercrm`)](https://github.com)**  
-
-  Established open-source CRM platform covering sales automation, lead routing, opportunity forecasting, inventory/quotes, and customer support portals.
-
-
-
-- **[Conduit / Atomic CRM (`marmelab/atomic-crm`)](https://github.com)**  
-
-  Lightweight, developer-friendly open-source CRM built with React Admin and Supabase featuring contact management, deal boards, tasks, and notes.
-
-
-
-- **[BillionMail / Mailwarm / Billion-Scale Outreach & Mautic (`mautic/mautic`)](https://github.com)**  
-
-  Leading open-source marketing and sales engagement automation platform supporting lead scoring, multi-step drip campaigns, landing pages, and CRM bi-directional sync.
-
-
-
-- **[Cal.com (`calcom/cal.com`)](https://github.com)**  
-
-  Leading open-source scheduling infrastructure (HubSpot Meetings / Calendly alternative) enabling round-robin sales routing, lead qualification forms, and CRM sync.
-
-
-
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com)**  
-
-  Open-source quoting, proposals, and client portal platform pairing seamlessly with CRMs to send branded sales quotes, capture e-signatures, and collect payments.
-
-
-
-- **[NocoDB (`nocodb/nocodb`) & Baserow (`bram2w/baserow`)](https://github.com)**  
-
-  Open-source no-code relational databases enabling sales teams to build custom Attio/Airtable-style CRM pipelines, Kanban deal boards, and lead enrichment tables.
-
-
-
-- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com)**  
-
-  Open-source omnichannel customer engagement platform capturing live website chat, WhatsApp, and social leads directly into sales pipelines.
-
-
-
-- **[Listmonk (`knadh/listmonk`)](https://github.com)**  
-
-  High-performance, self-hosted newsletter and email campaign manager suited for outbound announcements, customer nurture sequences, and segmentation.
-
-
-
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
-
-  Fair-code/open-source workflow automation tool with 400+ integrations used to enrich inbound leads, route Slack deal alerts, sync LinkedIn/web forms, and automate follow-ups.
-
-
-
-- **[Apache Superset (`apache/superset`) & Metabase (`metabase/metabase`)](https://github.com)**  
-
-  Open-source business intelligence platforms connecting directly to CRM SQL databases to build sales velocity, win-rate, quota attainment, and pipeline forecast dashboards.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Axelor Open Suite (`axelor/axelor-open-suite`)](https://github.com)** for a modular open-source ERP and CRM featuring BPMN workflow-driven sales pipelines, territories, and mobile apps.
-
-- **[Yetiforce CRM (`YetiForceCompany/YetiForceCRM`)](https://github.com)** for a feature-rich open-source CRM tailored for B2B enterprises with advanced permission matrices, time tracking, and quote modules.
-
-- **[Formbricks (`formbricks/formbricks`)](https://github.com)** for open-source lead capture surveys, website micro-polls, and customer discovery forms feeding into CRM workflows.
-
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com)** for self-hosted e-signatures and fillable PDF contracts accelerating deal closing and MSA/SOW sign-offs.
-
-- **[Twenty / Clay-Style Enrichment Scripts (`crawl4ai` + `n8n`)](https://github.com)** for open-source web data extraction paired with workflow automation to enrich prospect accounts and company firmographics.
+<div align="center">
+  <sub>Last updated: December 2026 • Maintained by <a href="https://github.com/ishandutta2007">ishandutta2007</a> • ⭐ Star this repo if you find it useful!</sub>
+</div>
