@@ -48,9 +48,9 @@
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending) — badges link to stargazers page*
+*Sorted by GitHub_Stars (descending) — badges link to stargazers page*
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="Stars"/></a> | Fair-code workflow automation (400+ integrations) for lead enrichment, deal alerts, CRM sync |
 | [apache/superset](https://github.com/apache/superset) | <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="Stars"/></a> | Open-source BI platform for sales velocity, win-rate, quota attainment dashboards |
@@ -79,7 +79,7 @@
 
 ### 🌟 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [axelor/axelor-open-suite](https://github.com/axelor/axelor-open-suite) | <a href="https://github.com/axelor/axelor-open-suite/stargazers"><img src="https://img.shields.io/github/stars/axelor/axelor-open-suite?style=social&color=white" alt="Stars"/></a> | Modular ERP/CRM with BPMN workflow-driven sales pipelines, territories, mobile apps |
 | [YetiForceCompany/YetiForceCRM](https://github.com/YetiForceCompany/YetiForceCRM) | <a href="https://github.com/YetiForceCompany/YetiForceCRM/stargazers"><img src="https://img.shields.io/github/stars/YetiForceCompany/YetiForceCRM?style=social&color=white" alt="Stars"/></a> | Feature-rich B2B CRM — advanced permissions, time tracking, quote modules |
@@ -96,8 +96,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 1. Fork the repo
 2. Add your entry in the appropriate section (SaaS or Open-Source)
 3. Ensure pricing, free tier, and company data are accurate and sourced
-4. For open-source: include star badge linking to stargazers page
-5. Sort tables as specified (SaaS by company size desc, OSS by stars desc)
+4. For open-source: include Stars_Badge linking to stargazers page
+5. Sort tables as specified (SaaS by company size desc, OSS by GitHub_Stars desc)
 6. Submit PR 🚀
 
 ---
