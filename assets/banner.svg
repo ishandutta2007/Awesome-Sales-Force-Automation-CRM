@@ -142,7 +142,7 @@
           text-anchor="middle"
           dominant-baseline="middle"
           letter-spacing="0.5px">
-      Awesome Sales Force Automation & CRM
+      Awesome Sales Force Automation &amp; CRM
     </text>
     
     <!-- Subtitle -->
@@ -154,7 +154,7 @@
           text-anchor="middle"
           dominant-baseline="middle"
           letter-spacing="0.3px">
-      Curated list of SaaS platforms & open-source projects for sales teams & RevOps leaders
+      Curated list of SaaS platforms &amp; open-source projects for sales teams &amp; RevOps leaders
     </text>
   </g>
   
